@@ -2,7 +2,7 @@ tldr;
 
 I Joined Github **4** years ago.
 
-Since then I pushed **849** commits, opened **53** issues, submitted **390** pull requests, and contributed to **1** public repositories.
+Since then I pushed **849** commits, opened **53** issues, submitted **392** pull requests, and contributed to **1** public repositories.
 
 Most used languages across my projects:
 
